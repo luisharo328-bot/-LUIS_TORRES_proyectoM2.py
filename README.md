@@ -20,5 +20,5 @@ Es un menu con 2 retos en lenguaje python
 - USe break para que el programa se finalice una vez se haya ingresado los datos.
 
 ## Reflexión sobre M2
-En este modulo aprendí  y logre reconocer como mantener una sección del programa siempre y el usuario pueda percibir esa interfaz y me permitió compreneder de una mejor manera la sangría es decir las condiciones tienen un orden según la variable, función anteriormente difinida.
+En este modulo aprendí  y logre reconocer como mantener una sección del programa siempre y el usuario pueda percibir esa interfaz y me permitió comprender de una mejor manera la sangría en la programación, es decir las condiciones tienen un orden según la variable, función anteriormente definida.
 Considero que este M2 me ayudo ha mejorar mi comprensión en lenguaje programador un poco más.
